@@ -6,7 +6,7 @@ A hands-on learning portfolio covering AWS Cloud, DevOps, Infrastructure as Code
 
 | # | Project | AWS Services | Status |
 |---|---|---|---|
-| 01 | Static Website Hosting | S3, CloudFront, Route 53, ACM | Planned |
+| 01 | Static Website Hosting | S3, CloudFront, Route 53, ACM | Deployed |
 | 02 | Three-Tier Application | VPC, ALB, EC2, Auto Scaling, RDS | Planned |
 | 03 | Serverless API | API Gateway, Lambda, DynamoDB | Planned |
 | 04 | Event-Driven Architecture | S3, Lambda, SNS | Planned |
