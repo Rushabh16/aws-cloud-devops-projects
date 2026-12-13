@@ -1,5 +1,9 @@
 # Project 02: Enterprise Three-Tier Web Application on AWS
 
+## Architecture Diagram
+
+![Three-tier AWS application architecture](architecture/architecture.svg)
+
 ## 1. Project Overview
 
 Designed and deployed a three-tier web application on AWS using a segmented VPC network, an internet-facing Application Load Balancer, EC2 application servers managed by an Auto Scaling Group, and Amazon RDS for the database tier.
@@ -160,7 +164,7 @@ The Flask application uses Boto3 and the EC2 instance role to retrieve the secre
 - **Updated version:** Version 2, configured as the default version.
 - **Deployment method:** Auto Scaling Group Instance Refresh.
 
-The Instance Refresh was started to replace the existing instances with instances launched from AMI v2. Confirm the refresh has completed successfully and both target instances are healthy before treating this deployment step as complete.
+The Instance Refresh completed successfully (100%). Both replacement instances are InService and the ALB target group reports both targets healthy.
 
 The original AMI is retained temporarily as a rollback option. Review and retire it only after the updated deployment has been validated and any credentials included in the old image have been rotated.
 
@@ -176,7 +180,7 @@ The original AMI is retained temporarily as a rollback option. Review and retire
 | ALB target health | Application targets healthy | Verified during deployment |
 | Manual EC2 termination | ASG launches a replacement | Verified |
 | Application health-check failure | Unhealthy instance replaced | Verified |
-| AMI v2 and Launch Template v2 | New instances use updated image | Instance Refresh started; final completion to be confirmed |
+| AMI v2 and Launch Template v2 | New instances use updated image | Verified; Instance Refresh successful at 100% and both targets healthy |
 
 ## 12. Cost Management and Cleanup
 
@@ -217,6 +221,6 @@ Before pausing or deleting the project:
 
 **Core architecture and application deployment:** Implemented and tested.
 
-**Final deployment validation:** Confirm Instance Refresh completion, verify two healthy targets, and test the application through the ALB using the updated instances.
+**Final deployment validation:** Instance Refresh completed successfully and both targets are healthy. HTTPS is deferred because no custom domain is available.
 
-**Remaining enhancement:** Configure HTTPS on the ALB if a suitable domain name and ACM certificate are available.
+**Optional enhancement:** Configure HTTPS on the ALB if a suitable domain name and ACM certificate become available.
