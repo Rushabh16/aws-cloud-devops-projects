@@ -6,9 +6,9 @@ A hands-on learning portfolio covering AWS Cloud, DevOps, Infrastructure as Code
 
 | # | Project | AWS Services | Status |
 |---|---|---|---|
-| 01 | Static Website Hosting | S3, CloudFront, Route 53, ACM | Deployed |
-| 02 | Three-Tier Application | VPC, ALB, EC2, Auto Scaling, RDS | Deployed |
-| 03 | Serverless API | API Gateway, Lambda, DynamoDB | Planned |
+| 01 | [Static Website Hosting](01-static-website/) | S3, CloudFront | Deployed |
+| 02 | [Three-Tier Application](02-three-tier-app/) | VPC, ALB, EC2, Auto Scaling, RDS, Systems Manager | Completed (test environment cleaned up) |
+| 03 | [Serverless Employee Management API](03-serverless-api/) | API Gateway HTTP API, Lambda, DynamoDB, IAM, CloudWatch | Implemented and tested (API Gateway deleted; remaining cleanup pending) |
 | 04 | Event-Driven Architecture | S3, Lambda, SNS | Planned |
 | 05 | Infrastructure as Code | Terraform, S3 Backend, State Locking | Planned |
 | 06 | CI/CD Pipeline | GitHub Actions, AWS IAM OIDC | Planned |
@@ -39,12 +39,14 @@ A hands-on learning portfolio covering AWS Cloud, DevOps, Infrastructure as Code
 
 ## Cost Management
 
-All projects are designed as temporary learning environments.
+Projects are designed with cost awareness. Resources are kept only when needed for demonstration; temporary resources are removed after testing where appropriate.
 
 - AWS Region: US East (N. Virginia) — `us-east-1`
 - Target total budget: ₹5,000
-- Resources will be deleted after testing.
-- Cost estimates and cleanup procedures will be documented for every project.
+- Project 01 static website is intended to remain deployed.
+- Project 02's temporary high-cost infrastructure was cleaned up after testing.
+- Project 03's API Gateway HTTP API was deleted after testing; Lambda, DynamoDB, CloudWatch, and project-specific IAM cleanup remains pending.
+- Check AWS Billing and Cost Explorer regularly. Usage, storage, and requests may still incur charges; free-tier eligibility depends on the account and current AWS terms.
 
 ## Repository Structure
 
@@ -78,4 +80,4 @@ Each project will include:
 
 ---
 
-**Note:** This repository documents hands-on AWS Cloud and DevOps learning projects. Project completion status will be updated as implementations are completed.
+**Note:** This repository documents hands-on AWS Cloud and DevOps learning projects. Project status reflects implementation and resource lifecycle; a completed project does not necessarily mean its AWS resources remain deployed.
