@@ -7,8 +7,8 @@ A hands-on learning portfolio covering AWS Cloud, DevOps, Infrastructure as Code
 | # | Project | AWS Services | Status |
 |---|---|---|---|
 | 01 | [Static Website Hosting](01-static-website/) | S3, CloudFront | Deployed |
-| 02 | [Three-Tier Application](02-three-tier-app/) | VPC, ALB, EC2, Auto Scaling, RDS, Systems Manager | Completed (test environment cleaned up) |
-| 03 | [Serverless Employee Management API](03-serverless-api/) | API Gateway HTTP API, Lambda, DynamoDB, IAM, CloudWatch | Implemented and tested (API Gateway deleted; remaining cleanup pending) |
+| 02 | [Three-Tier Application](02-three-tier-app/) | VPC, ALB, EC2, Auto Scaling, RDS, Systems Manager | Completed |
+| 03 | [Serverless Employee Management API](03-serverless-api/) | API Gateway HTTP API, Lambda, DynamoDB, IAM, CloudWatch | Completed |
 | 04 | Event-Driven Architecture | S3, Lambda, SNS | Planned |
 | 05 | Infrastructure as Code | Terraform, S3 Backend, State Locking | Planned |
 | 06 | CI/CD Pipeline | GitHub Actions, AWS IAM OIDC | Planned |
